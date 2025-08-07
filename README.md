@@ -1,12 +1,97 @@
-# React + Vite
+# ⚡ ReactJS Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website built using **ReactJS**, **Tailwind CSS**, **Lucide Icons**, and JavaScript. This site showcases projects, skills, and contact details with a sleek UI/UX and dark mode support.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Preview
 
-## Expanding the ESLint configuration
+👉 [Live Demo](https://modern-portfolio-eight-chi.vercel.app/) &nbsp; 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📁 Project Structure
+
+```
+
+portfolio-website/
+├── public/
+│   └── projects/
+│       └── images/
+│           ├── img\_1.jpg
+│           ├── img\_2.jpg
+│           └── img\_3.jpg
+├── src/
+│   ├── components/
+│   │   ├── ThemeToggle.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ProjectCard.jsx
+│   │   └── ContactsSection.jsx
+│   ├── lib/
+│   │   └── utils.js
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   └── Error.jsx
+│   └── App.js
+│   └── main.jsx
+├── tailwind.config.js
+├── postcss.config.js
+├── package.json
+└── README.md
+
+````
+
+---
+
+## 🛠️ Tech Stack
+
+- **ReactJS** – JavaScript library for building UIs
+- **Tailwind CSS** – Utility-first CSS framework for fast UI development
+- **Lucide React Icons** – For modern, lightweight icons
+- **HTML5 & CSS3** – Markup and styling
+- **JavaScript (ES6+)** – Core programming
+
+---
+
+## 📌 Features
+
+- 💡 Clean, minimal and responsive layout
+- 🎨 Theme toggle (dark/light mode)
+- 🧩 Modular components structure
+- 🖼️ Dynamic project listing with images and tags
+- 📬 Contact section with form and social icons
+- ❌ Custom 404 error page
+
+---
+
+## 🧠 About `utils.js` in `/lib`
+
+```js
+// utils.js
+export function cn(...inputs) {
+  return twMerge(clsx(inputs));
+}
+````
+
+### Purpose:
+
+The `cn()` function allows class names to be written in multiline format with conditional logic. It helps structure your Tailwind classes across multiple lines cleanly, rather than as one long string.
+
+✅ Example:
+
+```js
+className={cn(
+  "text-white",
+  isDark && "bg-black",
+  isActive ? "font-bold" : "font-light"
+)}
+```
+
+---
+
+## 📩 Contribution
+
+Feel free to fork and improve the site or suggest new ideas via pull requests.
+
+
+
